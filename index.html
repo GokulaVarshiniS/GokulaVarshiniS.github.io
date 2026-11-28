@@ -25,7 +25,7 @@ h2 .serif{font-size:1.1em}
 /* hero */
 .hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;padding-bottom:7vh;overflow:hidden}
 .mark{position:absolute;top:8vh;left:50%;transform:translateX(-50%);font-weight:800;font-size:clamp(5rem,22vw,20rem);letter-spacing:-.05em;color:#15161c0f;white-space:nowrap;user-select:none}
-.char{position:absolute;right:50%;transform:translateX(50%);bottom:0;height:84vh;max-width:90vw;object-fit:contain;object-position:bottom;z-index:1;-webkit-mask-image:linear-gradient(#000 85%,transparent);mask-image:linear-gradient(#000 85%,transparent)}
+.char{position:absolute;right:50%;transform:translateX(50%);bottom:0;height:90vh;max-width:90vw;object-fit:contain;object-position:bottom;z-index:1;}
 .hero .wrap{position:relative;z-index:2;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
 .hero h1{font-size:clamp(2.4rem,7vw,5.2rem);line-height:.98;letter-spacing:-.03em}
 .hero h1 .serif{display:block}
@@ -35,6 +35,16 @@ h2 .serif{font-size:1.1em}
 .btn:hover{transform:translateY(-2px)}
 .side{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
 #snd{position:absolute;top:80px;right:5vw;z-index:5;font-size:.78rem;padding:8px 14px;background:#fffc}
+.char{transition:transform .25s ease-out}
+.mark{transition:transform .25s ease-out}
+#cur{position:fixed;top:0;left:0;width:34px;height:34px;border:1.5px solid var(--ink);border-radius:50%;pointer-events:none;z-index:99;transform:translate(-50%,-50%);transition:width .2s,height .2s,background .2s;mix-blend-mode:difference;border-color:#fff}
+#cur.big{width:64px;height:64px;background:#fff}
+@media(hover:none){#cur{display:none}}
+.tile{position:relative;overflow:hidden;cursor:default;background:#15161c}
+.tile::after{content:"";position:absolute;inset:0;background:radial-gradient(120px circle at var(--mx,50%) var(--my,50%),#f3f0e655,transparent 60%);opacity:0;transition:opacity .25s}
+.tile:hover::after{opacity:1}
+.tile:hover{transform:translateY(-6px) scale(1.06);background:#2b2d38}
+.pc{transform-style:preserve-3d;will-change:transform}
 /* about */
 .about{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
 .about p{color:#3c3b37;margin-bottom:14px;max-width:520px}
@@ -89,9 +99,8 @@ footer{padding:50px 0;color:var(--mute);font-size:.82rem;border-top:1px solid va
 <header class="hero" id="top">
   <div class="mark">VARSHINI</div>
   <!-- Put hero.mp4 (talking video) and/or hero.png in the same folder as this file -->
-  <video class="char" id="vid" autoplay muted loop playsinline poster="hero.png" onerror="this.style.display='none'">
-    <source src="hero.mp4" type="video/mp4">
-  </video>
+  <img class="char" id="himg" src="hero.png" alt="Gokula Varshini S">
+  <video class="char" id="vid" autoplay muted loop playsinline style="display:none"></video>
   <button class="btn" id="snd" style="display:none">&#128266; Hear me</button>
   <div class="wrap">
     <div>
@@ -119,7 +128,7 @@ footer{padding:50px 0;color:var(--mute);font-size:.82rem;border-top:1px solid va
   </div>
   <div class="rv">
     <div class="badge">
-      <div class="av"><img src="hero.png" alt="" onerror="this.remove();this.parentNode.textContent='GV'"></div>
+      <div class="av"><img src="hero.png" alt="" style="object-position:50% 8%;transform:scale(1.9);transform-origin:50% 12%" onerror="this.remove();this.parentNode.textContent='GV'"></div>
       <b>Gokula Varshini S</b>
       <small>AI/ML ENGINEER</small><br>
       <small>NURA9 TECHNOLOGIES</small>
@@ -207,8 +216,26 @@ $("proj").innerHTML=projects.map(p=>`<div class="pc rv"><small>${p.c}</small><h3
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 const v=$("vid"),b=$("snd");
-v.addEventListener("loadeddata",()=>{b.style.display="inline-block"});
+fetch("hero.mp4",{method:"HEAD"}).then(r=>{if(r.ok){v.src="hero.mp4";v.addEventListener("loadeddata",()=>{v.style.display="block";$("himg").style.display="none";b.style.display="inline-block"},{once:true})}}).catch(()=>{});
 b.onclick=()=>{v.muted=!v.muted;v.currentTime=0;v.play();b.innerHTML=v.muted?"&#128266; Hear me":"&#128263; Mute"};
+/* mouse effects */
+const cur=document.createElement("div");cur.id="cur";document.body.appendChild(cur);
+let tx=0,ty=0,cx=0,cy=0;
+addEventListener("mousemove",e=>{tx=e.clientX;ty=e.clientY;
+ const nx=(e.clientX/innerWidth-.5),ny=(e.clientY/innerHeight-.5);
+ const ch=document.querySelectorAll(".char"),mk=document.querySelector(".mark");
+ ch.forEach(c=>c.style.transform=`translateX(50%) translate(${nx*-18}px,${ny*-8}px)`);
+ if(mk)mk.style.transform=`translateX(-50%) translate(${nx*40}px,${ny*20}px)`;
+ const t=e.target.closest&&e.target.closest(".tile");
+ if(t){const r=t.getBoundingClientRect();t.style.setProperty("--mx",(e.clientX-r.left)+"px");t.style.setProperty("--my",(e.clientY-r.top)+"px")}
+ cur.classList.toggle("big",!!(e.target.closest&&e.target.closest("a,button,.tile,.pc")));
+});
+(function loop(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.left=cx+"px";cur.style.top=cy+"px";requestAnimationFrame(loop)})();
+document.addEventListener("mousemove",e=>{const c=e.target.closest&&e.target.closest(".pc");
+ document.querySelectorAll(".pc").forEach(p=>{if(p!==c)p.style.transform=""});
+ if(!c)return;const r=c.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+ c.style.transform=`perspective(800px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-6px)`});
+document.querySelectorAll(".btn").forEach(b=>{b.addEventListener("mousemove",e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener("mouseleave",()=>b.style.transform="")});
 $("yr").textContent=new Date().getFullYear();
 </script>
 </body>
