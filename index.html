@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gokula Varshini S | AI/ML Engineer</title>
+<meta name="description" content="AI/ML Engineer building computer vision, LLM and RAG applications.">
+<style>
+:root{--bg:#0f171e;--bg2:#1a242f;--blue:#00a8e1;--text:#f2f5f7;--mute:#8197a4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:14px 4vw;background:linear-gradient(#0f171ef2,#0f171e99);backdrop-filter:blur(6px)}
+.logo{font-weight:800;font-size:1.15rem;color:var(--blue)}
+nav a.l{color:var(--mute);font-size:.95rem}nav a.l:hover{color:var(--text)}
+nav .sp{flex:1}
+.btn{display:inline-block;padding:10px 22px;border-radius:6px;font-weight:600;border:0;cursor:pointer;font-size:.95rem}
+.btn.p{background:var(--blue);color:#001a24}.btn.s{background:#ffffff1f;color:var(--text)}
+.btn:hover{filter:brightness(1.15)}
+.hero{min-height:88vh;display:flex;align-items:center;padding:110px 4vw 60px;background:radial-gradient(900px 500px at 80% 30%,#0b3b52 0,transparent 70%),linear-gradient(90deg,#0f171e 40%,#0f171e00)}
+.hero .tag{color:var(--blue);font-weight:700;letter-spacing:.12em;font-size:.8rem;margin-bottom:12px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1;margin-bottom:14px}
+.hero p{max-width:560px;color:#c5d2db;font-size:1.1rem;margin-bottom:22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.meta span{background:#ffffff14;border-radius:4px;padding:3px 10px;font-size:.8rem;color:#c5d2db}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:34px 4vw}
+h2{font-size:1.3rem;margin-bottom:14px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.chip{background:var(--bg2);color:var(--mute);border:1px solid #2c3b49;padding:7px 16px;border-radius:99px;cursor:pointer;font-size:.9rem}
+.chip.on,.chip:hover{background:var(--blue);color:#001a24;border-color:var(--blue)}
+.row{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 16px;scroll-snap-type:x proximity}
+.row::-webkit-scrollbar{height:6px}.row::-webkit-scrollbar-thumb{background:#2c3b49;border-radius:9px}
+.card{flex:0 0 270px;scroll-snap-align:start;background:var(--bg2);border-radius:10px;overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:scale(1.04);box-shadow:0 10px 30px #0008}
+.poster{height:150px;display:flex;align-items:flex-end;padding:12px;font-weight:800;font-size:1.15rem;text-shadow:0 2px 8px #0008}
+.card .b{padding:12px 14px 16px}
+.card .b small{color:var(--blue);font-weight:600;font-size:.75rem;letter-spacing:.05em}
+.card .b p{color:var(--mute);font-size:.88rem;margin-top:4px}
+.hide{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.box{background:var(--bg2);border-radius:10px;padding:18px}
+.box h3{font-size:.95rem;color:var(--blue);margin-bottom:8px}
+.box li{list-style:none;color:#c5d2db;font-size:.92rem;padding:2px 0}
+.stats{display:flex;gap:14px;flex-wrap:wrap}
+.stat{background:var(--bg2);border-radius:10px;padding:18px 26px;min-width:150px}
+.stat b{display:block;font-size:1.8rem;color:var(--blue)}.stat span{color:var(--mute);font-size:.85rem}
+.modal{position:fixed;inset:0;background:#000b;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.mbox{background:var(--bg2);border-radius:12px;max-width:620px;width:100%;max-height:88vh;overflow:auto}
+.mbox .poster{height:170px;font-size:1.6rem}
+.mbody{padding:22px}
+.mbody h3{font-size:.85rem;color:var(--blue);margin:14px 0 4px;letter-spacing:.05em}
+.mbody p,.mbody li{color:#c5d2db;font-size:.95rem}
+.mbody ul{padding-left:18px}
+.x{float:right;background:#0008;color:#fff;border:0;border-radius:50%;width:34px;height:34px;margin:10px;cursor:pointer;font-size:1rem;position:relative;z-index:2}
+footer{padding:40px 4vw;color:var(--mute);font-size:.85rem;border-top:1px solid #1f2d3a;margin-top:20px}
+@media(max-width:640px){nav .l{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#top">GVS</a>
+  <a class="l" href="#projects">Projects</a>
+  <a class="l" href="#work">Work</a>
+  <a class="l" href="#skills">Skills</a>
+  <span class="sp"></span>
+  <a class="btn p" href="#contact">Contact</a>
+</nav>
+
+<header class="hero" id="top">
+  <div>
+    <div class="tag">NOW STREAMING</div>
+    <h1>Gokula Varshini S</h1>
+    <p>AI/ML Engineer. I build computer vision, LLM and RAG applications, plus secure backends that take them to production.</p>
+    <div class="meta"><span>AI/ML Engineer @ Nura9 Technologies</span><span>Python</span><span>Computer Vision</span><span>LLM &amp; RAG</span><span>Open to India &amp; abroad roles</span></div>
+    <div class="cta">
+      <a class="btn p" href="#projects">&#9654; Watch Projects</a>
+      <a class="btn s" href="https://www.linkedin.com/in/sgokulavarshinie32" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn s" href="https://github.com/GokulaVarshiniS" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="stats">
+    <div class="stat"><b>9 mo</b><span>AI/ML Engineer at Nura9</span></div>
+    <div class="stat"><b>6</b><span>Projects</span></div>
+    <div class="stat"><b>Winner</b><span>Vibeathon 2.0</span></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="chips" id="chips"></div>
+  <div class="row" id="prow"></div>
+</section>
+
+<section id="work">
+  <h2>Work at Nura9 <span style="color:var(--mute);font-weight:400;font-size:.9rem">(high-level, internal details not shared)</span></h2>
+  <div class="row" id="wrow"></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="box"><h3>GenAI &amp; LLM</h3><ul><li>LLM tool-calling</li><li>RAG</li><li>NLP pipelines</li></ul></div>
+    <div class="box"><h3>ML &amp; Vision</h3><ul><li>YOLOv8, CNN</li><li>PyTorch, TensorFlow, Keras</li><li>Scikit-learn</li></ul></div>
+    <div class="box"><h3>Backend &amp; Data</h3><ul><li>Python, SQL, PostgreSQL</li><li>Django REST Framework</li><li>RBAC, Pandas, NumPy, Streamlit</li></ul></div>
+    <div class="box"><h3>Cloud &amp; Tools</h3><ul><li>AWS S3, SNS, IAM, EC2</li><li>Docker, Git, GitHub</li><li>Power BI</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Education &amp; Certifications</h2>
+  <div class="grid">
+    <div class="box"><h3>MCA</h3><li>SRM Institute of Science and Technology</li></div>
+    <div class="box"><h3>B.Sc Information Technology</h3><li>Vellalar College for Women</li></div>
+    <div class="box"><h3>Master Data Science Program</h3><li>HCL GUVI</li></div>
+    <div class="box"><h3>Certifications</h3><ul><li>Microsoft Power BI</li><li>AI Agents Course</li><li>Python Coder Badge (Kaggle)</li></ul></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="color:#c5d2db;margin-bottom:16px">Open to AI/ML roles in India and abroad (visa sponsorship required for abroad).</p>
+  <div class="cta">
+    <a class="btn p" href="mailto:gokulavarshini2112@gmail.com">Email me</a>
+    <a class="btn s" href="https://www.linkedin.com/in/sgokulavarshinie32" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn s" href="https://github.com/GokulaVarshiniS" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+<footer>&copy; <span id="yr"></span> Gokula Varshini S</footer>
+
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+
+<script>
+/* EDIT HERE: replace each link with the exact repo URL */
+const GH="https://github.com/GokulaVarshiniS";
+const projects=[
+ {t:"SolarGuard",c:"Computer Vision",g:"linear-gradient(135deg,#f7971e,#7a3b00)",s:"Defect detection on solar panels with YOLOv8.",
+  d:"A computer vision system that detects defects on solar panels.",h:["YOLOv8 based object detection","92% precision on the evaluation set"],stack:"Python, YOLOv8, OpenCV",link:GH},
+ {t:"Image Caption Generator",c:"Computer Vision",g:"linear-gradient(135deg,#6a11cb,#2575fc)",s:"Generates captions for images (Flickr8k).",
+  d:"A deep learning model that combines a CNN image encoder with a sequence decoder to describe images in natural language.",h:["Trained on the Flickr8k dataset","CNN encoder + language decoder"],stack:"Python, CNN, Deep Learning",link:GH},
+ {t:"Crop Production Prediction",c:"Data Science",g:"linear-gradient(135deg,#56ab2f,#1d4d1a)",s:"Predicts crop production from agricultural data.",
+  d:"A machine learning project that predicts crop production from agricultural features.",h:["About 85% accuracy"],stack:"Python, Pandas, Scikit-learn",link:GH},
+ {t:"Tourism Experience Analytics",c:"Data Science",g:"linear-gradient(135deg,#00c6ff,#0d3b66)",s:"Tourism analytics and prediction dashboard.",
+  d:"An analytics dashboard with a prediction model built on tourism data.",h:["R² = 0.82 on the regression model"],stack:"Python, Pandas, Streamlit",link:GH},
+ {t:"Bird Species Dashboard",c:"Data Science",g:"linear-gradient(135deg,#11998e,#38ef7d55)",s:"Interactive dashboard for bird species data.",
+  d:"An interactive dashboard to explore bird species data.",h:["Interactive filters and charts"],stack:"Python, Pandas, Streamlit",link:GH},
+ {t:"Game Analytics",c:"Data Science",g:"linear-gradient(135deg,#ee0979,#4a0d2e)",s:"Insights from game data.",
+  d:"An analysis project that finds patterns and insights in game data.",h:["Exploratory analysis and visualisation"],stack:"Python, Pandas, Power BI",link:GH}
+];
+const work=[
+ {t:"AI Chatbot",c:"GenAI/LLM",g:"linear-gradient(135deg,#7f00ff,#e100ff55)",s:"LLM tool-calling and RAG, deployed to production.",
+  d:"Built and deployed an AI chatbot using LLM tool-calling and Retrieval-Augmented Generation (RAG).",h:["Deployed to production"],stack:"Python, LLM, RAG"},
+ {t:"Face Login Authentication",c:"Computer Vision",g:"linear-gradient(135deg,#0575e6,#021b79)",s:"Face-based login, deployed to production.",
+  d:"Built a face login authentication system for an application.",h:["Deployed to production"],stack:"Python, Computer Vision"},
+ {t:"RBAC Permission System",c:"Backend",g:"linear-gradient(135deg,#414345,#232526)",s:"Secure multi-tenant access control.",
+  d:"Designed role-based access control with user-level permission overrides for a multi-tenant backend.",h:["Django REST Framework","Isolated PostgreSQL schemas"],stack:"Django REST Framework, PostgreSQL"},
+ {t:"ML & Vision Pipelines",c:"Computer Vision",g:"linear-gradient(135deg,#f12711,#f5af19)",s:"YOLOv8 and CNN pipelines, end to end.",
+  d:"Built YOLOv8 and CNN based computer vision pipelines and end-to-end ML pipelines with Streamlit.",h:["YOLOv8, CNN","Streamlit apps"],stack:"Python, YOLOv8, CNN, Streamlit"}
+];
+const cats=["All","Computer Vision","GenAI/LLM","Data Science","Backend"];
+const all=[...projects,...work];
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+function card(p,i){return `<div class="card" data-i="${i}" data-c="${esc(p.c)}"><div class="poster" style="background:${p.g}">${esc(p.t)}</div><div class="b"><small>${esc(p.c.toUpperCase())}</small><p>${esc(p.s)}</p></div></div>`}
+$("prow").innerHTML=projects.map((p,i)=>card(p,i)).join("");
+$("wrow").innerHTML=work.map((p,i)=>card(p,projects.length+i)).join("");
+$("chips").innerHTML=cats.map((c,i)=>`<button class="chip${i?"":" on"}" data-c="${c}">${c}</button>`).join("");
+$("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;
+ document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));
+ document.querySelectorAll("#prow .card").forEach(c=>c.classList.toggle("hide",b.dataset.c!=="All"&&c.dataset.c!==b.dataset.c));
+};
+document.body.addEventListener("click",e=>{const c=e.target.closest(".card");if(!c)return;
+ const p=all[+c.dataset.i];
+ $("mbox").innerHTML=`<button class="x" aria-label="Close">&#10005;</button><div class="poster" style="background:${p.g}">${esc(p.t)}</div><div class="mbody"><p>${esc(p.d)}</p><h3>HIGHLIGHTS</h3><ul>${p.h.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h3>TECH</h3><p>${esc(p.stack)}</p>${p.link?`<p style="margin-top:18px"><a class="btn p" href="${p.link}" target="_blank" rel="noopener">View on GitHub</a></p>`:""}</div>`;
+ $("modal").classList.add("on");
+});
+$("modal").onclick=e=>{if(e.target.id==="modal"||e.target.closest(".x"))$("modal").classList.remove("on")};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("modal").classList.remove("on")});
+$("yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
