@@ -82,7 +82,7 @@ nav a{position:relative;z-index:1;padding:8px 15px;border-radius:99px;font-size:
 .pbody .btn{align-self:flex-start;padding:9px 18px;font-size:.82rem}
 .sub{font:.7rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:44px}
 .nine{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:20px}
-.nc{background:var(--card);border-radius:20px;padding:22px;box-shadow:inset 0 0 0 1px var(--line);transition:transform .2s,box-shadow .4s}.nc b{display:block;font-size:1.05rem;margin:4px 0}.nc span{color:var(--ink2);font-size:.9rem}
+.nc{background:var(--card);border-radius:20px;padding:22px;box-shadow:inset 0 0 0 1px var(--line);transition:transform .2s,box-shadow .4s}.nc b{display:block;font-size:1.05rem;margin:4px 0}.nc span{color:var(--ink2);font-size:.9rem}.nc[style*="--ink"] span,.nc[style*="--ink"] .tag{color:#d8d4c8}.nc[style*="--ink"] b{font-size:1.4rem}
 .tilt{transform-style:preserve-3d;will-change:transform}
 /* certs */
 .band2{background:var(--card);border-block:1px solid var(--line)}.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px}.cg .st{position:sticky;top:110px;align-self:start}
@@ -125,16 +125,16 @@ footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mute);font-si
 
 <section id="about"><div class="wrap about">
 <div class="rv"><div class="tag">01 &mdash; About</div><h2>Hi, I'm <span class="serif">Gokula Varshini.</span></h2>
-<p>I'm an AI/ML Engineer at Nura9 Technologies. I work on LLM tool-calling and RAG chatbots, computer vision with YOLOv8 and CNNs, and role-based access control for multi-tenant backends.</p>
+<p>I'm an AI/ML Engineer at Nura9 Technologies. My core work is role-based access control for a multi-tenant school platform on Django REST Framework and PostgreSQL. I also build LLM tool-calling and RAG chatbots, and computer vision with YOLOv8 and CNNs.</p>
 <p>MCA from SRMIST, B.Sc IT from Vellalar College for Women, and the HCL GUVI Master Data Science Program.</p>
 <div class="ct"><a class="btn d mag" href="https://github.com/GokulaVarshiniS" target="_blank" rel="noopener">GitHub</a><a class="btn mag" href="https://www.linkedin.com/in/sgokulavarshinie32" target="_blank" rel="noopener">LinkedIn</a></div></div>
 <div class="lan"><div class="swing" id="swing"><div class="strap"><div>GOKULA VARSHINI S &middot; AI/ML ENGINEER &middot; GOKULA VARSHINI S &middot; AI/ML ENGINEER &middot; GOKULA VARSHINI S &middot; AI/ML ENGINEER &middot; </div></div><div class="clip"></div>
 <div class="flip" id="flip" tabindex="0" role="button" aria-label="Flip ID card"><div class="inn">
 <div class="face"><div class="band">DEVELOPER ID</div><div class="ph"><div><img src="hero.png" alt=""></div></div><div class="cd"><b>Gokula Varshini S</b><small>AI/ML Engineer</small></div>
 <div class="rows"><div>Company<b>Nura9</b></div><div>Since<b>Mar 2026</b></div><div>Mode<b>Remote</b></div></div><div class="bar"></div></div>
-<div class="face back"><h4>What I am</h4><ul><li>AI/ML Engineer at Nura9 Technologies</li><li>MCA, SRMIST</li><li>LLM, RAG and computer vision</li><li>Vibeathon 2.0 winner</li></ul><small>If found, say hello &middot; gokulavarshini2112@gmail.com</small></div>
+<div class="face back"><h4>What I am</h4><ul><li>AI/ML Engineer at Nura9 Technologies</li><li>MCA, SRMIST</li><li>RBAC for multi-tenant backends</li><li>LLM, RAG and computer vision</li><li>Vibeathon 2.0 winner</li></ul><small>If found, say hello &middot; gokulavarshini2112@gmail.com</small></div>
 </div></div></div></div>
-<div class="facts rv"><div class="tag">Quick facts</div><div><small>Current role</small><b>AI/ML Engineer, Nura9 Technologies</b></div><div><small>Education</small><b>MCA, SRMIST</b></div><div><small>Focus</small><b>LLM, RAG, Computer Vision</b></div><div><small>Email</small><b>gokulavarshini2112@gmail.com</b></div></div>
+<div class="facts rv"><div class="tag">Quick facts</div><div><small>Current role</small><b>AI/ML Engineer, Nura9 Technologies</b></div><div><small>Education</small><b>MCA, SRMIST</b></div><div><small>Focus</small><b>RBAC, Multi-tenant Backends, LLM, Computer Vision</b></div><div><small>Email</small><b>gokulavarshini2112@gmail.com</b></div></div>
 </div></section>
 
 <section id="skills"><div class="wrap"><div class="tag rv">02 &mdash; Skills</div><h2 class="rv">My <span class="serif">toolkit.</span></h2>
@@ -177,7 +177,7 @@ const projects=[
 {k:"Data Science",t:"Tourism Experience Analytics",d:"Analytics dashboard with a prediction model.",h:["R² = 0.82"],s:["Python","Pandas","Streamlit"],l:GH},
 {k:"Data Science",t:"Bird Species Dashboard",d:"Interactive dashboard to explore bird species data.",h:["Interactive filters and charts"],s:["Python","Pandas","Streamlit"],l:GH},
 {k:"Data Science",t:"Game Analytics",d:"Finds patterns and insights in game data.",h:["Exploratory analysis and visualisation"],s:["Python","Pandas","Power BI"],l:GH}];
-const work=[["GenAI / LLM","AI Chatbot","LLM tool-calling and RAG chatbot, deployed to production."],["Computer Vision","Face Login Authentication","Face-based login, deployed to production."],["Backend","RBAC Permission System","Role-based access control with user-level overrides, Django REST Framework, isolated PostgreSQL schemas."],["ML & Vision","Vision & ML Pipelines","YOLOv8 and CNN pipelines, plus end-to-end ML pipelines with Streamlit."]];
+const work=[["Backend &middot; Security","RBAC Permission System","Role-based access control for a multi-tenant school ERP: admin, teacher, student and parent roles, user-level permission overrides, Django REST Framework, isolated PostgreSQL schemas per tenant."],["GenAI / LLM","AI Chatbot","LLM tool-calling and RAG chatbot, deployed to production."],["Computer Vision","Face Login Authentication","Face-based login, deployed to production."],["ML & Vision","Vision & ML Pipelines","YOLOv8 and CNN pipelines, plus end-to-end ML pipelines with Streamlit."]];
 const certs=[["Microsoft Power BI","Certification"],["AI Agents Course","Certification"],["Master Data Science Program","HCL GUVI"],["Python Coder Badge","Kaggle"]];
 /* skills: hover lights one tile, others go muted; family tab lights that family */
 const cats=["All",...new Set(skills.map(s=>s[1]))];
@@ -191,7 +191,7 @@ $("tiles").addEventListener("mouseleave",()=>{const on=document.querySelector(".
 $("acc").innerHTML=projects.map((p,i)=>`<div class="pn${i?"":" open"}" tabindex="0"><div class="spine"><span style="font:.7rem 'JetBrains Mono';color:var(--mute)">${String(i+1).padStart(2,"0")}</span><span class="vt">${esc(p.t)}</span><span class="pl">+</span></div><div class="pbody"><span class="tag" style="margin:0">${String(i+1).padStart(2,"0")} &middot; ${esc(p.k)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><ul>${p.h.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="chips">${p.s.map(x=>`<span>${esc(x)}</span>`).join("")}</div><a class="btn" href="${p.l}" target="_blank" rel="noopener">View on GitHub &#8599;</a></div></div>`).join("");
 const pns=[...document.querySelectorAll(".pn")],openP=p=>pns.forEach(x=>x.classList.toggle("open",x===p));
 pns.forEach(p=>{p.onmouseenter=()=>{if(innerWidth>900)openP(p)};p.onfocus=()=>openP(p);p.onclick=()=>openP(p)});
-$("nine").innerHTML=work.map((w,i)=>`<div class="nc rv tilt" style="--i:${i}"><span class="tag" style="margin:0">${esc(w[0])}</span><b>${esc(w[1])}</b><span>${esc(w[2])}</span></div>`).join("");
+$("nine").innerHTML=work.map((w,i)=>`<div class="nc rv tilt" style="--i:${i};${i?"":"grid-column:1/-1;background:var(--ink);color:#fff"}"><span class="tag" style="margin:0">${w[0]}</span><b>${esc(w[1])}</b><span>${esc(w[2])}</span></div>`).join("");
 $("certs").innerHTML=certs.map((c,i)=>`<div class="cr rv" style="--i:${i}"><span class="n">${String(i+1).padStart(2,"0")}</span><span class="t">${esc(c[0])}<small>${esc(c[1])}</small></span><span class="ar">&#8599;</span></div>`).join("");
 /* contact */
 (function walk(n){[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();[...c.textContent].forEach(ch=>{if(ch===" ")f.append(" ");else{const s=document.createElement("span");s.className="l";s.textContent=ch;s.onmouseenter=()=>{s.classList.remove("hop");void s.offsetWidth;s.classList.add("hop")};f.append(s)}});c.replaceWith(f)}else walk(c)})})($("mega"));
